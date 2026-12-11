@@ -3,7 +3,7 @@
 A fully responsive, modern landing page for a fictional SaaS product (TaskFlow). Built from scratch as part of the Elevvo Pathways Frontend Internship.
 
 ## Live Demo
-[View the live site here](https://markocira42-cmd.github.io/elevvo-taskflow/)
+[View the live site here](https://markocira.github.io/elevvo-taskflow/)
 
 ## Key Features
 - **Modern UI/UX:** Features a clean, SaaS-style design using a 60-30-10 color system and generous spacing.
